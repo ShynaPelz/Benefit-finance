@@ -1,0 +1,308 @@
+html {
+    overflow-x: hidden;
+}
+
+.nav {
+    margin: 20px 40px 0px 40px;
+    border-radius: 7px;
+}
+
+.hero-container {
+    margin-top: 170px;
+    margin-bottom: 120px;
+    background-color:  #EDE5FA;
+}
+
+.hero-about {
+    max-width: 80%;
+}
+
+.iphone-img {
+    margin-top: 150px;
+    align-items: center;
+    place-content: center;
+    max-width: 80%;
+}
+
+.iphone-bgr {
+   background-color: #5A23B1;
+   margin: 0px 80px;
+}
+
+.logo {
+    max-width: 90%;
+}
+
+.iphone {
+    max-width: 75%;
+}
+
+.bg {
+    /* margin: 50px 0px 0px 60px; */
+    border-radius: 10px;
+    background-color: #5A23B1;
+}
+
+.bgro-iphone {
+    margin: 40px 10px 0px 10px;
+    background-color: #5A23B1;
+    border-radius: 10px;
+}
+
+.features-abt {
+    max-width: 80%;
+}
+
+.save {
+    font-size: 14px;
+    max-width: 55%;
+    line-height: 15px;
+}
+
+.savings {
+    font-size: 14px;
+    max-width: 60%;
+    line-height: 15px;
+}
+
+.notification-opt {
+    font-size: 14px;
+    max-width: 70%;
+    line-height: 15px;
+}
+
+.iphone-3 {
+    max-width: 70%;
+}
+
+.radio-button {
+    margin: 40px 0px 0px 0px;
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: row;
+    margin-top: -7px;
+}
+    
+input[type="radio"] {
+    height: 16px;
+    accent-color: #19B087;
+    border-color: #19B087;
+    cursor: pointer;
+}
+    
+.connector {
+    width: 2px;
+    background-color: #19B087;
+    margin-left: -7px;
+    margin-top: 13px;
+}
+    
+.download{
+    margin-left: 40px;
+    display: inline-block;
+}
+    
+.option-title {
+    font-size: 16px;
+    display: inline-block;
+}
+    
+.about-option {
+    max-width: 85%;
+    font-size: 14px;
+    line-height: 17px;
+}
+
+.colo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 100px;
+    gap: 40px;
+}
+
+.Comment-Container {
+    max-width: 100%;
+    border-radius: 15px;
+}
+
+.comment-title {
+    max-width: 40%;
+    margin-top: 30px;
+}
+
+.commenters-img {
+    max-width: 100%;
+}
+
+.comments {
+    max-width: 75%;
+    padding-bottom: 20px;
+}
+
+.Plans-container {
+    max-width: 100%;
+}
+
+.plans-title {
+    max-width: 50%; 
+    margin-top: 30px;
+}
+
+.download-app-container {
+    /* margin: 70px 150px 70px 45px; */
+    background-color: #5A23B1; 
+    border-radius: 10px;
+}
+
+.topic {
+    max-width: 65%;
+}
+
+.get-started {
+    max-width: 70%;
+}
+
+.download-btn {
+    border: none; 
+    background-color: #19B087;
+}
+
+.iphone-4 {
+    max-width: 45%;
+}
+
+.footer-container {
+    margin: 0px 100px;
+   
+}
+
+.footer-row {
+    flex-direction: row;
+}
+
+.footer-abt {
+    color: #6C757D; 
+    font-size: 15px; 
+    line-height: 17px; 
+    max-width:75%;
+}
+
+.footer-opt {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+}
+
+@media only screen and (max-width: 768px) {
+    html {
+        overflow-x: hidden;
+    }
+    body {
+        overflow-x: hidden !important;
+    }
+    .nav {
+        margin: 15px 10px 0px 10px;
+    }
+    .hero-container {
+        margin: 170px 0px 0px 0px;
+    }
+    .logo {
+        width: 250px;
+        margin: 15px 0px 15px 0px;
+        display: block;
+        margin: auto;
+    }
+    .iphone-bgr {
+        background-color: #5A23B1;
+        margin: 0px;
+        border-radius: 10px;
+    }
+    .features-abt {
+        max-width: 100%;
+    }
+    .save {
+        max-width: 80%;
+    }
+    .savings {
+        max-width: 80%;
+    }
+    .iphone {
+        max-width: 100%;
+    }
+    .bgro-iphone {
+        margin: 40px 0px;
+    }
+    .bg {
+        margin: 40px 0px;
+    }
+    .iphone-3 {
+        max-width: 100%;
+    }
+    .comment-title {
+        max-width: 80%;
+    }
+    .colo {
+        flex-direction: column;
+        padding: 0px 10px;
+        gap: 30px;
+    }
+    .comments {
+        max-width: 70%;
+    }
+    .plans-title {
+        max-width: 85%;
+    }
+    .Plans-container {
+        margin: 0px;
+    }
+    .download-app-container {
+        padding: 0px 25px;
+    }
+    .download-abt {
+        padding: 0px;
+    }
+    .topic {
+        max-width: 75%;
+    }
+    .get-started {
+        max-width: 85%;
+    }
+    .download-btn {
+        max-width: 100%;
+        margin: 0px;
+    }
+    .img-con {
+        display: flex;
+        justify-content: center;
+    }
+    .iphone-4 {
+        max-width: 80%;
+    }
+    .footer-container {
+        margin: 0px;
+    }
+
+    .footer-abt {
+        max-width: 85%;
+    }
+    .footer-opt {
+        display: flex;
+        flex-direction: row;
+        gap: 50px;
+    }
+}
+
+@media only screen and (max-width: 992px) {
+}
+
+@media only screen and (max-width: 1024px) {
+    html {
+        overflow-x: hidden !important;
+    }
+    .iphone-img {
+        max-width: 100%;
+    }
+}
